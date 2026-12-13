@@ -2,7 +2,7 @@
 name: Conventional commit
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - edited
       - opened
@@ -25,7 +25,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: marocchino/sticky-pull-request-comment@v3
-        if: always() && (steps.lint_pr_title.outputs.error_message != null)
+        if: always() && (steps.lint_pr_title.outputs.error_message != null) && github.event.pull_request.head.repo.full_name == github.repository
         with:
           header: pr-title-wrong
           message: |
@@ -40,7 +40,7 @@ jobs:
             </details>
 
       - uses: marocchino/sticky-pull-request-comment@v3
-        if: ${{ steps.lint_pr_title.outputs.error_message == null }}
+        if: ${{ steps.lint_pr_title.outputs.error_message == null && github.event.pull_request.head.repo.full_name == github.repository }}
         with:
           header: pr-title-wrong
           delete: true
