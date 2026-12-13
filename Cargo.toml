@@ -51,7 +51,7 @@ serde = { version = "1", features = ["derive"] }
 serde_urlencoded = "0.7.1"
 
 # Processing
-walkdir = "2"
+walkdir = "3"
 rayon = "1"
 uuid = { version = "1", features = ["serde", "v4"] }
 chrono = { version = "0.4.32", features = ["serde"] }
