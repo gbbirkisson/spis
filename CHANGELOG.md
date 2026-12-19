@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.4](https://github.com/gbbirkisson/spis/compare/v0.15.3...v0.15.4) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate notify to v9.0.1 ([#773](https://github.com/gbbirkisson/spis/issues/773)) ([3730cff](https://github.com/gbbirkisson/spis/commit/3730cffc8bab713bbf0a14c292573777aa5070f4))
+
 ## [0.15.3](https://github.com/gbbirkisson/spis/compare/v0.15.2...v0.15.3) (2026-12-16)
 
 
