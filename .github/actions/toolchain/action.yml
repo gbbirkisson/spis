@@ -55,4 +55,4 @@ runs:
     - name: Install cargo-tarpaulin
       uses: taiki-e/cache-cargo-install-action@v3
       with:
-        tool: cargo-tarpaulin@0.38.0
+        tool: cargo-tarpaulin@0.39.0
