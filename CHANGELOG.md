@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.15.4](https://github.com/gbbirkisson/spis/compare/v0.15.3...v0.15.4) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency cargo-tarpaulin to 0.39.0 ([#775](https://github.com/gbbirkisson/spis/issues/775)) ([47ec223](https://github.com/gbbirkisson/spis/commit/47ec223e5581a6686b9fb06652d58c8c7f272e37))
+* **deps:** update rust crate notify to v9.0.1 ([#773](https://github.com/gbbirkisson/spis/issues/773)) ([3730cff](https://github.com/gbbirkisson/spis/commit/3730cffc8bab713bbf0a14c292573777aa5070f4))
+* **deps:** update rust crate thiserror to v2.0.24 ([#778](https://github.com/gbbirkisson/spis/issues/778)) ([8118330](https://github.com/gbbirkisson/spis/commit/811833034e6be66281a163ac6d2738c3ee2e1efc))
+* **deps:** update rust crate tokio to v1.55.0 ([#776](https://github.com/gbbirkisson/spis/issues/776)) ([9d92c29](https://github.com/gbbirkisson/spis/commit/9d92c291f0a7743b0b5fabeb215ea61cfa4f91f1))
+* **deps:** update rust crate uuid to v1.30.0 ([#777](https://github.com/gbbirkisson/spis/issues/777)) ([f3b7159](https://github.com/gbbirkisson/spis/commit/f3b715962478941024d1f365887b37c269d6b896))
+* **deps:** update rust to v1.101.0 ([#779](https://github.com/gbbirkisson/spis/issues/779)) ([7b5f0f8](https://github.com/gbbirkisson/spis/commit/7b5f0f8c3e24c2693ccf9926908f8aa3afdebdc3))
+
 ## [0.15.3](https://github.com/gbbirkisson/spis/compare/v0.15.2...v0.15.3) (2026-12-16)
 
 
