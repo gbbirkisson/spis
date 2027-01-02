@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.15.4](https://github.com/gbbirkisson/spis/compare/v0.15.3...v0.15.4) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency cargo-tarpaulin to 0.39.0 ([#775](https://github.com/gbbirkisson/spis/issues/775)) ([47ec223](https://github.com/gbbirkisson/spis/commit/47ec223e5581a6686b9fb06652d58c8c7f272e37))
+* **deps:** update rust crate notify to v9.0.1 ([#773](https://github.com/gbbirkisson/spis/issues/773)) ([3730cff](https://github.com/gbbirkisson/spis/commit/3730cffc8bab713bbf0a14c292573777aa5070f4))
+* **deps:** update rust crate thiserror to v2.0.24 ([#778](https://github.com/gbbirkisson/spis/issues/778)) ([8118330](https://github.com/gbbirkisson/spis/commit/811833034e6be66281a163ac6d2738c3ee2e1efc))
+* **deps:** update rust crate thiserror to v2.0.27 ([#781](https://github.com/gbbirkisson/spis/issues/781)) ([cd0fd4a](https://github.com/gbbirkisson/spis/commit/cd0fd4a75b3d50f2cb6d808df5b72e90cd4a4852))
+* **deps:** update rust crate thiserror to v2.0.28 ([#783](https://github.com/gbbirkisson/spis/issues/783)) ([0219087](https://github.com/gbbirkisson/spis/commit/02190876f2b1eb83a7edf262fc80bf4951726b72))
+* **deps:** update rust crate thiserror to v2.0.30 ([#785](https://github.com/gbbirkisson/spis/issues/785)) ([79768a1](https://github.com/gbbirkisson/spis/commit/79768a1cb6510673d84dae0295af8a2553893852))
+* **deps:** update rust crate thiserror to v2.0.31 ([#786](https://github.com/gbbirkisson/spis/issues/786)) ([78dd508](https://github.com/gbbirkisson/spis/commit/78dd5085f1bf439ad376e4c8d88b95b8b5dd66bc))
+* **deps:** update rust crate thiserror to v2.0.32 ([#787](https://github.com/gbbirkisson/spis/issues/787)) ([5b70788](https://github.com/gbbirkisson/spis/commit/5b707889887d0a3a6d6f67c08240d7094e9d0fb0))
+* **deps:** update rust crate tokio to v1.55.0 ([#776](https://github.com/gbbirkisson/spis/issues/776)) ([9d92c29](https://github.com/gbbirkisson/spis/commit/9d92c291f0a7743b0b5fabeb215ea61cfa4f91f1))
+* **deps:** update rust crate tokio to v1.55.1 ([#780](https://github.com/gbbirkisson/spis/issues/780)) ([2a10c64](https://github.com/gbbirkisson/spis/commit/2a10c646e75ed9b2e76b3e74c1f72255ec6ce227))
+* **deps:** update rust crate uuid to v1.30.0 ([#777](https://github.com/gbbirkisson/spis/issues/777)) ([f3b7159](https://github.com/gbbirkisson/spis/commit/f3b715962478941024d1f365887b37c269d6b896))
+* **deps:** update rust crate uuid to v1.30.1 ([#784](https://github.com/gbbirkisson/spis/issues/784)) ([2c77577](https://github.com/gbbirkisson/spis/commit/2c775770332e67210389fd6fa6da55cb82e512de))
+* **deps:** update rust to v1.101.0 ([#779](https://github.com/gbbirkisson/spis/issues/779)) ([7b5f0f8](https://github.com/gbbirkisson/spis/commit/7b5f0f8c3e24c2693ccf9926908f8aa3afdebdc3))
+
 ## [0.15.3](https://github.com/gbbirkisson/spis/compare/v0.15.2...v0.15.3) (2026-12-16)
 
 
